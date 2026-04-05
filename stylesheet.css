@@ -1,0 +1,327 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: darkseagreen;
+    margin:0;
+    padding:0;
+
+}
+
+/*CUSTOM FONT FAMILIES*/
+/*Embedded font (via download)*/
+@font-face{
+    src: url(fonts/Storybook\ font.ttf);
+    font-family:storybook;
+}
+
+@font-face{
+    src: url(fonts/Bookworm\ font.ttf);
+    font-family:bookworm;
+}
+
+@font-face{
+    src: url(fonts/CreamCake.otf);
+    font-family:creamcake;
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6D5959;
+    color: goldenrod;
+    padding:1px;
+}
+
+nav div img{
+    width: 150px;
+    height: 150px;
+    padding-left:10px;
+}
+
+
+
+.storeLogo img{
+    width: 150px;
+    height: 150px;
+/*
+font-size:24px;
+font-weight: bold;
+color:#fff;
+text-decoration: none;
+}
+*/
+}
+
+
+.navbar{
+    display: flex;
+    list-style: none;
+    margin:0;
+    padding: 0;
+    padding-right:1%;
+}
+
+.navbar li{
+    margin-left:1%;
+    /*margin-right: 8%;*/
+    text-align: center;
+}
+
+.navbar li a{
+    color: #fff;
+    text-decoration: none;
+    font-family: cursive;
+}
+
+/*END OF NAV BAR*/
+
+
+
+.centerpic{/*CENTERS PICTURE*/
+    margin-left: auto;
+    margin-right: auto;
+    width: 60%;
+}
+
+#bookcoverpic{
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+}
+
+
+.mainheader{
+    font-family:bookworm;
+    text-align: center;
+    background-color: palegoldenrod;
+    border: 2px solid goldenrod;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width:50%;
+    padding: 1%;
+
+}
+
+.smallheader{
+    font-family:bookworm;
+    text-align: center;
+    background-color: palegoldenrod;
+    border: 2px solid goldenrod;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width:30%;
+    padding: 1%;
+}
+
+
+
+.paragraph{
+    text-align: center;
+    font-family: bookworm;
+    font-weight: bold;
+    line-height: 150%;
+    background-color: palegoldenrod;
+    border: 2px solid goldenrod;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 4%;
+    width:50%;
+    padding: 1.5%;
+    
+}
+
+
+
+footer{
+    display: flex;
+    margin-top: 5.5%;
+    background-color: #6D5959;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+footer p{
+color: #fff;
+margin-left:3%;
+}
+
+/*JQUERY LIGHTBOX CSS*/
+
+.container{
+    width:70%;
+   /* min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center; */
+    padding: 50px 15%
+}
+
+
+.bookpages{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-gap:30px;
+}
+
+.bookpages img{
+    width:50%;
+    margin-left:25%;
+
+}
+
+
+/*CSS FOR EXPLORE SLIDER*/
+
+.bookdisplaysection{
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+#new{
+    text-align: center;
+    font-family: creamcake;
+    color:gold;
+    text-shadow: 3px 4px black;
+    font-size:250%;
+    background-color: darkgreen;
+    border: 2px solid darkgoldenrod;
+    border-radius: 15px;
+    padding: 1%;
+    margin-left: 35%;
+    margin-right: 37%;
+}
+
+#date{
+    text-align: center;
+    font-family: creamcake;
+    color:gold;
+    text-shadow: 3px 4px black;
+    font-size:250%;
+    border-radius: 15px;
+    margin-left: 35%;
+    margin-right: 37%;
+}
+
+
+#horror{
+    text-align: center;
+    font-family: creamcake;
+    color:mediumpurple;
+    text-shadow: 3px 4px mediumblue;
+    font-size:250%;
+    background-color: purple;
+    border: 3px solid black;
+    border-radius: 15px;
+    padding: 1%;
+    margin-left: 35%;
+    margin-right: 37%;
+}
+
+/*CSS FOR ABOUT US PAGE*/
+
+.meetTeampics{
+    width:40%;
+    height: auto;
+}
+
+/*CONTACT US PAGE CSS*/
+
+#contactForm{
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+label {
+    float: left;
+    width: 44%;
+    max-width: 51em;
+    text-align: right;
+  }
+
+  #space{
+    width: 37%;
+
+  }
+  
+  input, textarea {
+    margin-left: 1.5em;
+    margin-right: 1em;
+    margin-bottom: 1.5em;
+    line-height: 1.7em;
+  }
+  
+  #buttons input {
+    width: 6em;
+  }
+  
+
+  fieldset {
+    margin-top: 2em;
+    margin-bottom: 1em;
+    padding-top: 0.5em;
+    border: 10px double goldenrod;
+    background-color: palegoldenrod;
+  }
+  
+  legend {
+    font-weight: bold;
+    text-align: center;
+    color: forestgreen;
+    margin-bottom: 0.5em;
+    padding: 0.5em;
+  }
+  
+
+
+  
+  input:required:invalid{
+    background-image: url(images/warningIcon.png);
+    background-position: right top;
+    background-repeat: no-repeat;
+    border: 2px solid red;
+  }
+
+
+  input:required:invalid textarea{
+   background-image: url(images/warningIcon.png);
+    background-position: right top;
+    background-repeat: no-repeat;
+    border: 2px solid red;
+  }
+
+
+  textarea:required:invalid{
+    border: 2px solid red;
+  }
+  
+  input:focus:invalid{
+    background-image: url(images/invalidIcon.png);
+    background-position: right top;
+    background-repeat: no-repeat;
+      
+    
+  }
+  
+  input:required:valid{
+    /*background-image: url(images/validIcon.png);*/
+    background-position: right top;
+    background-repeat: no-repeat;
+  }
+  
+    .typhpmessage{
+    text-align: center;
+    color:goldenrod;
+  }
+
+  .typhpmessageerror{
+    text-align: center;
+    color:red;
+  }
+  
+  #confirmfieldset{
+padding-left:20%;
+padding-right:20%;}

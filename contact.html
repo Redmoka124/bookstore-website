@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>About Us</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="icon" type="icon" href="Images/StorybookNookFavicon(pgn).png">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="storelogo">
+                <a href="index.html"> <img src="Images/OMClogo.png" alt="One more chapter logo" width="150px" height="150px"></a>
+            </div>
+            <ul class="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bookMonth.html">Book of the Month</a></li>
+                <li><a href="explore.html">Explore Genres</a></li>
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+            </header>
+
+            <h1 class="mainheader">Contact Us!</h1>
+
+
+            <form action="contactUs.php" method="post" name="contactForm" id="contactForm">
+                <fieldset>
+                  <legend>
+                    Have any questions? Email Us!
+                  </legend>
+                  <div>
+                  <label for="firstName">First Name:</label>
+                  <input type="text" name="firstName" id="firstName" placeholder="First Name" required>
+                  <span></span>
+                </div>
+                
+        
+                <div>
+                  <label for="lastName">Last Name:</label>
+                  <input type="text" name="lastName" id="lastName" placeholder="Last Name" required>
+                  <span></span>
+                </div>
+        
+                  
+        
+                  <div>
+                  <label for="email">Email Address:</label>
+                  <input type="email" name="email" id="email" placeholder="Enter email address" required>
+                  <span></span>
+                </div>
+                
+        
+                  <div>
+                  <label for="email2">Verify Email Address:</label>
+                  <input type="email" name="email2" id="email2" placeholder="Re-enter email address" required>
+                  <span></span>
+                </div>
+                
+        
+                  <div>
+                  <label for="phone">Phone Number:</label>
+                  <input type="tel" name="phone" id="phone" pattern="\d{3}[\-]\d{3}[\-]\d{4}" placeholder="123-456-7890" required>
+                  <span></span>
+                  <br>
+                  </div>
+        
+        
+                  <div>
+                  <label for="message">Message:</label>
+                  <textarea id="message" name="message" rows="7" placeholder="Type your message here..." required></textarea>
+                  <span></span>
+                  </div>
+        
+                </fieldset>
+        
+                <fieldset id="buttons">
+                  <legend>Shoot us a message!
+                  </legend>
+                  
+                  <label id="space">&nbsp</label>
+                  <input type="submit" id="submit" value="Send">
+        
+                  <input type="reset" id="reset" value="Reset"><br>
+        
+                </fieldset>
+        
+              </form>
+
+
+
+    <footer>
+        <p>One More Chapter Bookstore&#169;<br>(414)643-8758<br>600 N Water St, WI, 53202 </p>
+    </footer>
+
+    <script src="jquery-3.7.0.min.js"></script>
+    <script src="javascript.js"></script>
+</body>
+
+
+
+</html>
